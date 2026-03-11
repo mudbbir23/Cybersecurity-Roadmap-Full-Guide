@@ -1,6 +1,8 @@
 #  Ultimate Roadmap to Cybersecurity Mastery
 
-
+<p align="center">
+  <img src="https://github.com/mudbbir23/Cybersecurity-Roadmap-Full-Guide/blob/main/images/cybersecurity_roadmap.jpeg" alt="Cybersecurity Roadmap Banner" width="800">
+</p>
 
 > **An all-in-one, step-by-step roadmap to mastering cybersecurity—from beginner to expert—featuring carefully selected resources, essential tools, and career guidance.**
 
@@ -1384,14 +1386,20 @@ Move through each phase in order, but don’t hesitate to explore topics that sp
 
 Contributions to this roadmap are welcome! Please feel free to submit a pull request or open an issue if you have suggestions for improvements or additions.
 
-1. Fork the repository
+1. Fork this repo to your GitHub account.
 2. Create your resource branch (`git checkout -b resource/new_tool`)
 3. Commit your changes (`git commit -m 'Add some resources'`)
 4. Push to the branch (`git push origin resource/new_tool`)
 5. Open a Pull Request
 
 ---
+<p align="center">
+  <i>"The weakest link in the security chain is the human element." - Kevin Mitnick</i>
+</p>
 
+<p align="center">
+  <i>"Security should be built in, not boltед on." - Adapted security principle</i>
+</p>
 
 <p align="center">
   Made by Mudbbir Ahmad 
