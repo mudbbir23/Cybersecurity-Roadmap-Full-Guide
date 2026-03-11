@@ -1,7 +1,7 @@
 #  Ultimate Roadmap to Cybersecurity Mastery
 
 <p align="center">
-  <img src="https://github.com/mudbbir23/Cybersecurity-Roadmap-Full-Guide/blob/main/images/cybersecurity_roadmap.jpeg" alt="Cybersecurity Roadmap Banner" width="800">
+  <img src="https://github.com/mudbbir23/Cybersecurity-Roadmap-Full-Guide/blob/28feb0fbe716b6a83a4189b2bb698e9bf729a9d3/images/cybersecurity_roadmap" alt="Cybersecurity Roadmap Banner" width="800">
 </p>
 
 > **An all-in-one, step-by-step roadmap to mastering cybersecurity—from beginner to expert—featuring carefully selected resources, essential tools, and career guidance.**
