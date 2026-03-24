@@ -1263,7 +1263,7 @@ Move through each phase in order, but don’t hesitate to explore topics that sp
 - [TryHackMe](https://tryhackme.com/) - Learn cybersecurity through CTF-like challenges
 - [OverTheWire](https://overthewire.org/wargames/) - Wargames for learning security concepts
 
-### Advanced CTFs
+### Advanced CTF's
 
 - [DEF CON CTF](https://www.defcon.org/html/links/dc-ctf.html) - One of the oldest and most prestigious CTFs
 - [CSAW CTF](https://www.csaw.io/ctf) - CTF competition by NYU Tandon School of Engineering
@@ -1287,7 +1287,7 @@ Move through each phase in order, but don’t hesitate to explore topics that sp
 
 ## Cybersecurity Labs and Practice Environments
 
-### Online Practice Environments
+### Online Practice Environment
 
 - [Hack The Box](https://www.hackthebox.eu/) - Online platform for penetration testing practice
 - [TryHackMe](https://tryhackme.com/) - Learn cybersecurity through hands-on exercises
