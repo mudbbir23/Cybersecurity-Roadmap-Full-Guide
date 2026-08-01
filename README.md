@@ -272,6 +272,7 @@ Move through each phase in order, but don’t hesitate to explore topics that sp
     - [WireGuard](https://www.wireguard.com/) - Modern VPN protocol
     - [Strongswan](https://www.strongswan.org/) - IPsec implementation
     - [OpenSSL](https://www.openssl.org/) - SSL/TLS toolkit
+    - [tools resources](https://inventory.raw.pm/tools.html) - Tools/resources
   - **Practical Exercises**:
     - Set up a site-to-site VPN
     - Configure a remote access VPN
